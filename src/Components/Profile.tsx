@@ -14,7 +14,7 @@ const Profile = () => {
       {/* Profile Image */}
       <div className="rounded-2xl overflow-hidden border border-gray-700">
         <img
-          src="./profile.jpeg"
+          src="./profile.png"
           alt="profile"
           className="w-full h-64 object-cover"
         />
