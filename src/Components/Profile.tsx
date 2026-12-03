@@ -4,7 +4,8 @@ const downloadCV = () => {
     link.href = "./Resume_(Salman_Shaikh).pdf";
     link.download = "My_Resume.pdf";
     link.click();
-}
+  }
+
 const Profile = () => {
    return (
   <div className="flex items-center ">
@@ -35,7 +36,7 @@ const Profile = () => {
 
 
       {/* Buttons */}
-      <div className="flex gap-3 mt-6">
+      <div className="flex flex-col gap-3 mt-6">
         <button onClick={() => downloadCV()} className="flex-1 bg-gray-800 text-gray-300 py-2 rounded-lg hover:bg-gray-700">
           <FontAwesomeIcon icon="download" className='text-green-500 mr-2 text-xl' />  Download CV
         </button>

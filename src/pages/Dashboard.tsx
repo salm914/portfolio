@@ -6,7 +6,7 @@ import Contact from '../Components/contact';
 import Technologies from '../Components/Technologies';
 import Projects from '../Components/Projects';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-
+import MyModal from '../Components/youtubeChannelBadge'
 const Dashboard = () => {
 
     return (
@@ -15,6 +15,7 @@ const Dashboard = () => {
             <Profile />
         </div>
         <div className="flex-1 overflow-y-auto p-2">
+            <MyModal />
             <Personal_details />
 
             <h2 className="mt-4 text-white text-2xl font-bold mb-3 mt-10 flex items-center gap-2">
